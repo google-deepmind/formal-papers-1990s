@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "bruck-kuczumow-reich-asymptotically-nonexpansive-1993"
+  description: "Lean 4 formalization of \"Convergence of iterates of asymptotically nonexpansive mappings in Banach spaces with the uniform Opial property\" (bruck-kuczumow-reich-asymptotically-nonexpansive-1993)."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Convergence of iterates of asymptotically nonexpansive mappings in Banach spaces with the uniform Opial property"
+    authors:
+      - "Ronald E. Bruck"
+      - "Tadeusz Kuczumow"
+      - "Simeon Reich"
+    id: "bruck-kuczumow-reich-asymptotically-nonexpansive-1993"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "not-contacted"
+    year: 1993
+    url: "https://doi.org/10.4064/cm-65-2-169-179"
+    source_category: "journals"
+    doi: "10.4064/cm-65-2-169-179"
+    venue: "Colloquium Mathematicum 65 (1993), no. 2, 169–179"
+    language: "en"
+
+classification:
+  msc2020:
+    - "47H09"
+    - "47H10"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "agent-reviewed"
